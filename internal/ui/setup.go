@@ -3,8 +3,8 @@ package ui
 import (
 	"strings"
 
-	"github.com/fariadepaula/lazycanvas/internal/canvas"
-	"github.com/fariadepaula/lazycanvas/internal/config"
+	"github.com/oarfaria/lazycanvas/internal/canvas"
+	"github.com/oarfaria/lazycanvas/internal/config"
 
 	"github.com/jesseduffield/gocui"
 )

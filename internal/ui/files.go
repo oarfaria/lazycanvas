@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/fariadepaula/lazycanvas/internal/canvas"
+	"github.com/oarfaria/lazycanvas/internal/canvas"
 
 	"github.com/jesseduffield/gocui"
 )

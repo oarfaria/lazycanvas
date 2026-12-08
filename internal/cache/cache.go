@@ -5,7 +5,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/fariadepaula/lazycanvas/internal/canvas"
+	"github.com/oarfaria/lazycanvas/internal/canvas"
 )
 
 // Data is the on-disk cache of the last successful sync, so the app has

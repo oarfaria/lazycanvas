@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/fariadepaula/lazycanvas/internal/canvas"
+	"github.com/oarfaria/lazycanvas/internal/canvas"
 )
 
 func TestFilesErrorMessage(t *testing.T) {

@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fariadepaula/lazycanvas/internal/canvas"
+	"github.com/oarfaria/lazycanvas/internal/canvas"
 )
 
 func TestShowDownloadResultOpensPopupWhenScreenIsFree(t *testing.T) {

@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/fariadepaula/lazycanvas/actions/workflows/ci.yml"><img src="https://github.com/fariadepaula/lazycanvas/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://goreportcard.com/report/github.com/fariadepaula/lazycanvas"><img src="https://goreportcard.com/badge/github.com/fariadepaula/lazycanvas" alt="Go Report Card"></a>
-  <a href="go.mod"><img src="https://img.shields.io/github/go-mod/go-version/fariadepaula/lazycanvas" alt="Go version"></a>
+  <a href="https://github.com/oarfaria/lazycanvas/actions/workflows/ci.yml"><img src="https://github.com/oarfaria/lazycanvas/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://goreportcard.com/report/github.com/oarfaria/lazycanvas"><img src="https://goreportcard.com/badge/github.com/oarfaria/lazycanvas" alt="Go Report Card"></a>
+  <a href="go.mod"><img src="https://img.shields.io/github/go-mod/go-version/oarfaria/lazycanvas" alt="Go version"></a>
 </p>
 
 <p align="center">
@@ -95,13 +95,13 @@ The last successful sync is cached to disk. On launch, lazycanvas shows cached d
 ### Go
 
 ```sh
-go install github.com/fariadepaula/lazycanvas@latest
+go install github.com/oarfaria/lazycanvas@latest
 ```
 
 ### From source
 
 ```sh
-git clone https://github.com/fariadepaula/lazycanvas.git
+git clone https://github.com/oarfaria/lazycanvas.git
 cd lazycanvas
 go build -o lazycanvas .
 ```

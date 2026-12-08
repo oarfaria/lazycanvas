@@ -1,4 +1,4 @@
-module github.com/fariadepaula/lazycanvas
+module github.com/oarfaria/lazycanvas
 
 go 1.26.6
 

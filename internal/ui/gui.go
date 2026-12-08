@@ -3,9 +3,9 @@ package ui
 import (
 	"time"
 
-	"github.com/fariadepaula/lazycanvas/internal/cache"
-	"github.com/fariadepaula/lazycanvas/internal/canvas"
-	"github.com/fariadepaula/lazycanvas/internal/config"
+	"github.com/oarfaria/lazycanvas/internal/cache"
+	"github.com/oarfaria/lazycanvas/internal/canvas"
+	"github.com/oarfaria/lazycanvas/internal/config"
 
 	"github.com/jesseduffield/gocui"
 )

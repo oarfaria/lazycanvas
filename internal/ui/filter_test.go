@@ -3,7 +3,7 @@ package ui
 import (
 	"testing"
 
-	"github.com/fariadepaula/lazycanvas/internal/canvas"
+	"github.com/oarfaria/lazycanvas/internal/canvas"
 )
 
 func TestFilterCourses(t *testing.T) {
